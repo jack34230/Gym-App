@@ -1,6 +1,6 @@
 // Gym floor service worker: everything the app needs is cached on install, so it opens offline.
-const VERSION = '60604be0f4b0';
-const FILES = ["fonts/barlow-400.woff2","fonts/barlow-500.woff2","fonts/barlow-600.woff2","fonts/barlow-condensed-600.woff2","fonts/barlow-condensed-700.woff2","fonts/fonts.css","fonts/OFL.txt","icons/apple-touch-icon.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","./","manifest.webmanifest","vendor/three.LICENSE.txt","vendor/three.min.js"];
+const VERSION = '8aff2bd35ea8';
+const FILES = ["apple-touch-icon.png","barlow-400.woff2","barlow-500.woff2","barlow-600.woff2","barlow-condensed-600.woff2","barlow-condensed-700.woff2","favicon-32.png","fonts.css","icon-192.png","icon-512.png","./","manifest.webmanifest","maskable-512.png","OFL.txt","three.LICENSE.txt","three.min.js"];
 const CACHE = 'gym-floor-' + VERSION;
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
